@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEasy | Simple E-commerce Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">ShopEasy<span>.</span></a>
+    <nav>
+      <a href="#products">Products</a>
+      <button id="myOrdersOpen" class="nav-button">My Orders</button>
+      <button id="loginOpen" class="nav-button">Login</button>
+      <button id="cartOpen" class="cart-button">Cart <span id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">SIMPLE • SMART • EVERYDAY</p>
+        <h1>Find something<br><span>you’ll love.</span></h1>
+        <p class="hero-copy">Discover useful products at friendly prices.</p>
+        <a class="primary-link" href="#products">Shop products</a>
+      </div>
+      <div class="hero-art"><div class="hero-circle">SHOP<br>SMART</div></div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">OUR COLLECTION</p>
+          <h2>Featured products</h2>
+        </div>
+        <span id="productMessage">Loading products...</span>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer>© 2026 ShopEasy. Simple E-commerce Store project.</footer>
+
+  <!-- Cart Panel -->
+  <div id="cartPanel" class="side-panel">
+    <div class="panel-head">
+      <h2>Your cart</h2>
+      <button class="close" data-close="cartPanel">×</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-bottom">
+      <strong id="cartTotal">Total: ₹0.00</strong>
+      <button id="checkoutButton" class="primary-button">Place order</button>
+    </div>
+  </div>
+
+  <!-- My Orders Panel -->
+  <div id="myOrdersPanel" class="side-panel">
+    <div class="panel-head">
+      <h2>My Orders</h2>
+      <button class="close" data-close="myOrdersPanel">×</button>
+    </div>
+    <div id="myOrdersList">
+      <p>Click My Orders to view your orders.</p>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-card">
+      <button class="close modal-close" data-close="loginModal">×</button>
+      <h2 id="authTitle">Login</h2>
+      <form id="authForm">
+        <input id="authName" placeholder="Your name" hidden>
+        <input id="authEmail" type="email" placeholder="Email" required>
+        <input id="authPassword" type="password" placeholder="Password (min 6 characters)" required>
+        <button id="authSubmit" class="primary-button" type="submit">Login</button>
+      </form>
+      <p id="authMessage"></p>
+      <button id="toggleAuth" class="text-button">Create an account</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
